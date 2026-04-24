@@ -1,2 +1,14 @@
-.claude
+# Python
+.claude/
 __pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store        # Mac
+Thumbs.db        # Windows
+
+# Editors
+.vscode/
+.idea/

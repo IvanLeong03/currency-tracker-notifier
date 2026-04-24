@@ -1,8 +1,11 @@
 import smtplib
 from email.mime.text import MIMEText
+import os
+from dotenv import load_dotenv
+load_dotenv()
 
-GMAIL_ADDRESS = 'quantumoopsie@gmail.com'
-GMAIL_APP_PASSWORD = 'jiknkobcnovoxvfx'
+GMAIL_ADDRESS = os.environ.get('GMAIL_ADDRESS')
+GMAIL_APP_PASSWORD = os.environ.get('GMAIL_APP_PASSWORD')
 
 def send_alert(rate, target):
     subject = f'JPY/HKD Alert: Rate dropped to {rate:.6f}'
