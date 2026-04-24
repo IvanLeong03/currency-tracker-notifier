@@ -1,5 +1,6 @@
-This program takes in a user defined stock and target price, and checks the price of the stock every minute.
+### Project changed to currency monitor
 
-If the price reaches the target, send an email to the user to notify.
+date: 24-04-2026
+
 
 
